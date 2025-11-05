@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Repository</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Academic Repository</h1>
+    <div class="nav">
+      <button id="studentTab" class="active">Student</button>
+      <button id="adminTab">Admin</button>
+    </div>
+  </header>
+
+  <main id="studentSection" class="section">
+    <div class="sidebar">
+      <h2>MCA Semester</h2>
+      <ul id="semesterList"></ul>
+
+      <h3>Subjects</h3>
+      <select id="subjectSelect"></select>
+    </div>
+
+    <div class="content">
+      <h2>Question Papers</h2>
+      <p id="paperCount"></p>
+      <div id="papersContainer" class="papers"></div>
+    </div>
+  </main>
+
+  <main id="adminSection" class="section hidden">
+    <div class="admin-login" id="loginPanel">
+      <h2>Admin Login</h2>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button id="loginBtn">Login</button>
+      <p class="hint">Hint: teacher / password123</p>
+    </div>
+
+    <div class="admin-panel hidden" id="adminPanel">
+      <h2>Upload Question Paper</h2>
+      <label>Semester:</label>
+      <select id="adminSemester"></select>
+
+      <label>Subject:</label>
+      <select id="adminSubject"></select>
+
+      <label>Title:</label>
+      <input type="text" id="paperTitle" placeholder="Title (optional)" />
+
+      <input type="file" id="fileInput" />
+      <button id="uploadBtn">Upload</button>
+
+      <h3>Uploaded Papers</h3>
+      <div id="adminPapers" class="papers"></div>
+      <button id="logoutBtn" class="logout">Logout</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
